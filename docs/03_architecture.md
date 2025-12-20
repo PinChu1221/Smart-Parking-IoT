@@ -3,8 +3,11 @@
 ## 3.1 Overall System Architecture
 This section presents the overall design of the Smart Parking System, including its system architecture, hardware and software components used, communication protocols and data flow. In this system, a four-layer IoT architecture (Perception, Network, Application, Security) is used as a framework in guiding the selections and integrations of components at each layer.
 
-<img width="864" height="419" alt="image" src="https://github.com/user-attachments/assets/06f5021b-2913-4f86-9150-6406e7b31cac" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/06f5021b-2913-4f86-9150-6406e7b31cac" alt="Simplified Data Flow Diagram">
+</p>
 
+<p align="center"><b>Figure 2:</b> Simplified data flow of the Smart Parking System</p>
 
 **Figure 2:** Simplified data flow of the Smart Parking System
 
@@ -40,6 +43,8 @@ HTTPS is used because it encrypts data before transmission. This prevents the da
 | Ultrasonic Sensor | Measures distance between the sensor and vehicle to determine parking slot occupancy. | 2 |
 | LED Light | Displays parking slot occupancy status using visual indicators (red = occupied, green = available). | 2 |
 | Resistor | Limits current flow to LED indicators to prevent damage to GPIO pins and LEDs. | 2 |
+
+<p align="center"><b>Table 1:</b> Hardware components used and their description</p>
 
 ---
 
