@@ -6,7 +6,7 @@ This section presents the overall design of the Smart Parking System, including 
 <img width="864" height="419" alt="image" src="https://github.com/user-attachments/assets/06f5021b-2913-4f86-9150-6406e7b31cac" />
 
 
-<p align="center"><b>Figure 1:</b> System Architecture of the Smart Parking System</p>
+**Figure 2:** Simplified data flow of the Smart Parking System
 
 ---
 
