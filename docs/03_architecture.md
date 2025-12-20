@@ -4,7 +4,7 @@
 This section presents the overall design of the Smart Parking System, including its system architecture, hardware and software components used, communication protocols and data flow. In this system, a four-layer IoT architecture (Perception, Network, Application, Security) is used as a framework in guiding the selections and integrations of components at each layer.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/06f5021b-2913-4f86-9150-6406e7b31cac" alt="Simplified Data Flow Diagram">
+  <img src="https://github.com/user-attachments/assets/c737b17c-495b-43f7-8c40-ca05df748968" alt="Simplified Data Flow Diagram">
 </p>
 
 <p align="center"><b>Figure 2:</b> Simplified data flow of the Smart Parking System</p>
