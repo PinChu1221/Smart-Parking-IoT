@@ -9,8 +9,6 @@ This section presents the overall design of the Smart Parking System, including 
 
 <p align="center"><b>Figure 2:</b> Simplified data flow of the Smart Parking System</p>
 
-**Figure 2:** Simplified data flow of the Smart Parking System
-
 ---
 
 ## 3.1.1 Perception Layer
